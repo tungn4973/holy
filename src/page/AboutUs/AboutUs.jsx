@@ -1,8 +1,5 @@
 import { motion } from "framer-motion"
-import bannerPath from "../../assets/aboutus/bannerAboutus.png"
-import imagePath1 from "../../assets/aboutus/aboutus1.png"
-import imagePath2 from "../../assets/aboutus/aboutus2.png"
-import imagePath3 from "../../assets/aboutus/aboutus2.png"
+// Removed missing image imports
 import { CheckOutlined } from "@ant-design/icons"
 
 export default function AboutUs() {
@@ -38,11 +35,10 @@ export default function AboutUs() {
 
     return (
         <div className={styles.mainContainer}>
-            <img 
-                src={bannerPath} 
-                alt="" 
-                className={styles.banner}
-            />
+            {/* Banner image removed due to missing file */}
+            <div className={styles.banner} style={{background: '#e5e7eb', height: 200, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+                <span style={{color: '#888', fontSize: 24}}>Banner Image Unavailable</span>
+            </div>
 
             <div className={styles.container1}>
                 <div className={styles.cardInfo1}>
@@ -79,14 +75,10 @@ export default function AboutUs() {
             </div>
             <h2 className="text-center text-4xl font-bold">Giá trị cốt lõi</h2>
             <div className={styles.container3}>
-                <motion.img
-                    initial="hidden"
-                    whileInView="visible"
-                    viewport={{ once: true }}
-                    variants={slideInLeft}
-                    src={imagePath1}
-                    className={styles.image}
-                />
+                {/* Image removed due to missing file */}
+                <div className={styles.image} style={{background: '#f3f4f6', width: 400, height: 250, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: 12, boxShadow: '0 2px 8px #0001'}}>
+                    <span style={{color: '#888'}}>Image Unavailable</span>
+                </div>
                 <motion.div
                     initial="hidden"
                     whileInView="visible"
@@ -116,25 +108,17 @@ export default function AboutUs() {
                         với chế độ đãi ngộ tương xứng với năng lực và đóng góp, 
                         tạo ra các cơ hội làm việc tại các bệnh viện lớn và phát triển công bằng.</p>
                 </motion.div>
-                 <motion.img
-                    initial="hidden"
-                    whileInView="visible"
-                    viewport={{ once: true }}
-                    variants={slideInRight}
-                    src={imagePath2}
-                    className={styles.image}
-                />
+                {/* Image removed due to missing file */}
+                <div className={styles.image} style={{background: '#f3f4f6', width: 400, height: 250, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: 12, boxShadow: '0 2px 8px #0001'}}>
+                    <span style={{color: '#888'}}>Image Unavailable</span>
+                </div>
             </div>
 
             <div className={styles.container5}>
-                <motion.img
-                    initial="hidden"
-                    whileInView="visible"
-                    viewport={{ once: true }}
-                    variants={slideInLeft}
-                    src={imagePath1}
-                    className={styles.image}
-                />
+                {/* Image removed due to missing file */}
+                <div className={styles.image} style={{background: '#f3f4f6', width: 400, height: 250, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: 12, boxShadow: '0 2px 8px #0001'}}>
+                    <span style={{color: '#888'}}>Image Unavailable</span>
+                </div>
                 <motion.div
                     initial="hidden"
                     whileInView="visible"
